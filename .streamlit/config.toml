@@ -1,0 +1,15 @@
+[theme]
+base = "light"
+primaryColor = "#5145CD"
+backgroundColor = "#F5F7FC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#172033"
+borderColor = "#DCE3F0"
+linkColor = "#3457C5"
+codeBackgroundColor = "#EDF1FA"
+codeTextColor = "#26334A"
+font = "sans-serif"
+baseRadius = "medium"
+paddingTop = "1.5rem"
+paddingBottom = "2rem"
+chartCategoricalColors = ["#4169E1", "#7950C7", "#16835D", "#B76E00", "#CF3E4D", "#00899A"]
